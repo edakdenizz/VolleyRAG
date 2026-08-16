@@ -1,0 +1,40 @@
+{
+  "team_a": "Türkiye",
+  "team_b": "Sırbistan",
+  "score": "3-2",
+  "winner": "Türkiye",
+  "year": "2023",
+  "tournament": "EuroVolley",
+  "round_name": "Final",
+  "attack_pct_a": "%44",
+  "attack_pct_b": "%41",
+  "blocks_a": "10",
+  "blocks_b": "9",
+  "aces_a": "8",
+  "aces_b": "4",
+  "errors_a": "20",
+  "errors_b": "25",
+  "sets": [
+    {
+      "a": 25,
+      "b": 22
+    },
+    {
+      "a": 22,
+      "b": 25
+    },
+    {
+      "a": 25,
+      "b": 23
+    },
+    {
+      "a": 23,
+      "b": 25
+    },
+    {
+      "a": 15,
+      "b": 12
+    }
+  ],
+  "notes": "Beş set oynanan nefes kesen final."
+}

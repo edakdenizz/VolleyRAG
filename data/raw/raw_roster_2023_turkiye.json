@@ -1,0 +1,99 @@
+{
+  "team": "Türkiye",
+  "year": "2023",
+  "tournament": "VNL / EuroVolley",
+  "coach": "Daniele Santarelli",
+  "players": [
+    {
+      "number": "1",
+      "name": "Eda Erdem Dündar",
+      "position": "Kurucu (S)",
+      "height": "1.80m",
+      "club": "VakıfBank"
+    },
+    {
+      "number": "4",
+      "name": "Ayça Ayhan",
+      "position": "Dış Smaçör (OH)",
+      "height": "1.83m",
+      "club": "Eczacıbaşı"
+    },
+    {
+      "number": "6",
+      "name": "Zehra Güneş",
+      "position": "Orta Oyuncu (MB)",
+      "height": "1.97m",
+      "club": "VakıfBank"
+    },
+    {
+      "number": "8",
+      "name": "Ebrar Karakurt",
+      "position": "Karşı Smaçör (OPP)",
+      "height": "1.84m",
+      "club": "Imoco Volley"
+    },
+    {
+      "number": "10",
+      "name": "Melissa Vargas",
+      "position": "Dış Smaçör (OH)",
+      "height": "1.87m",
+      "club": "VakıfBank"
+    },
+    {
+      "number": "11",
+      "name": "Meryem Boz",
+      "position": "Dış Smaçör (OH)",
+      "height": "1.83m",
+      "club": "NEC Red Rockets"
+    },
+    {
+      "number": "13",
+      "name": "Simge Aköz",
+      "position": "Orta Oyuncu (MB)",
+      "height": "1.88m",
+      "club": "Eczacıbaşı"
+    },
+    {
+      "number": "14",
+      "name": "Seda Yildirim",
+      "position": "Dış Smaçör (OH)",
+      "height": "1.84m",
+      "club": "Eczacıbaşı"
+    },
+    {
+      "number": "15",
+      "name": "Gizem Örge",
+      "position": "Libero (L)",
+      "height": "1.72m",
+      "club": "VakıfBank"
+    },
+    {
+      "number": "16",
+      "name": "Aleyna Çalışkan",
+      "position": "Kurucu (S)",
+      "height": "1.75m",
+      "club": "Galatasaray"
+    },
+    {
+      "number": "17",
+      "name": "İlkin Aydın",
+      "position": "Libero (L)",
+      "height": "1.73m",
+      "club": "VakıfBank"
+    },
+    {
+      "number": "18",
+      "name": "Cansu Özbay",
+      "position": "Orta Oyuncu (MB)",
+      "height": "1.90m",
+      "club": "Eczacıbaşı"
+    },
+    {
+      "number": "20",
+      "name": "Naz Aydemir Akyol",
+      "position": "Dış Smaçör (OH)",
+      "height": "1.85m",
+      "club": "Eczacıbaşı"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "team_a": "ABD",
+  "team_b": "Brezilya",
+  "score": "3-0",
+  "winner": "ABD",
+  "year": "2021",
+  "tournament": "Olimpiyat",
+  "round_name": "Final",
+  "attack_pct_a": "%48",
+  "attack_pct_b": "%39",
+  "blocks_a": "7",
+  "blocks_b": "4",
+  "aces_a": "6",
+  "aces_b": "2",
+  "errors_a": "16",
+  "errors_b": "20",
+  "sets": [
+    {
+      "a": 25,
+      "b": 21
+    },
+    {
+      "a": 25,
+      "b": 20
+    },
+    {
+      "a": 25,
+      "b": 15
+    }
+  ],
+  "notes": "ABD Tokyo'da ilk Olimpiyat altınını kazandı."
+}

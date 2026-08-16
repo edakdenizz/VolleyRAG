@@ -1,0 +1,40 @@
+{
+  "team_a": "İtalya",
+  "team_b": "ABD",
+  "score": "3-2",
+  "winner": "İtalya",
+  "year": "2024",
+  "tournament": "Olimpiyat",
+  "round_name": "Final",
+  "attack_pct_a": "%44",
+  "attack_pct_b": "%42",
+  "blocks_a": "11",
+  "blocks_b": "8",
+  "aces_a": "6",
+  "aces_b": "5",
+  "errors_a": "21",
+  "errors_b": "19",
+  "sets": [
+    {
+      "a": 25,
+      "b": 18
+    },
+    {
+      "a": 20,
+      "b": 25
+    },
+    {
+      "a": 25,
+      "b": 22
+    },
+    {
+      "a": 23,
+      "b": 25
+    },
+    {
+      "a": 15,
+      "b": 12
+    }
+  ],
+  "notes": "Paris'te beş sette İtalya ilk Olimpiyat altınını kazandı."
+}

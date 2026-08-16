@@ -1,0 +1,64 @@
+{
+  "team": "Brezilya",
+  "year": "2022",
+  "tournament": "VNL / Dünya Şampiyonası",
+  "coach": "José Roberto Guimarães",
+  "players": [
+    {
+      "number": "1",
+      "name": "Macris",
+      "position": "Kurucu (S)",
+      "height": "1.74m",
+      "club": "Sesi Vôlei"
+    },
+    {
+      "number": "4",
+      "name": "Ana Cristina",
+      "position": "Karşı Smaçör (OPP)",
+      "height": "1.92m",
+      "club": "Osasco São Cristóvão Saúde"
+    },
+    {
+      "number": "8",
+      "name": "Gabriela Guimarães",
+      "position": "Dış Smaçör (OH)",
+      "height": "1.84m",
+      "club": "Imoco Volley"
+    },
+    {
+      "number": "11",
+      "name": "Roberta Ratzke",
+      "position": "Kurucu (S)",
+      "height": "1.83m",
+      "club": "Minas Tênis Clube"
+    },
+    {
+      "number": "13",
+      "name": "Carol Albuquerque",
+      "position": "Orta Oyuncu (MB)",
+      "height": "1.92m",
+      "club": "Osasco São Cristóvão Saúde"
+    },
+    {
+      "number": "16",
+      "name": "Adenizia",
+      "position": "Orta Oyuncu (MB)",
+      "height": "1.86m",
+      "club": "Osasco São Cristóvão Saúde"
+    },
+    {
+      "number": "19",
+      "name": "Rosamaria Montibeller",
+      "position": "Dış Smaçör (OH)",
+      "height": "1.80m",
+      "club": "Türkiye Ligi"
+    },
+    {
+      "number": "20",
+      "name": "Natalia",
+      "position": "Libero (L)",
+      "height": "1.72m",
+      "club": "Osasco São Cristóvão Saúde"
+    }
+  ]
+}

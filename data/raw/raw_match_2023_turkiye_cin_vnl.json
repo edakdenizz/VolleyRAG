@@ -1,0 +1,32 @@
+{
+  "team_a": "Türkiye",
+  "team_b": "Çin",
+  "score": "3-0",
+  "winner": "Türkiye",
+  "year": "2023",
+  "tournament": "VNL",
+  "round_name": "Final",
+  "attack_pct_a": "%46",
+  "attack_pct_b": "%38",
+  "blocks_a": "9",
+  "blocks_b": "5",
+  "aces_a": "7",
+  "aces_b": "3",
+  "errors_a": "18",
+  "errors_b": "22",
+  "sets": [
+    {
+      "a": 25,
+      "b": 21
+    },
+    {
+      "a": 25,
+      "b": 18
+    },
+    {
+      "a": 25,
+      "b": 22
+    }
+  ],
+  "notes": "Türkiye ilk VNL şampiyonluğunu harika bir oyunla kazandı."
+}

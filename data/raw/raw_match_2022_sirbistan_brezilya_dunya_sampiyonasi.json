@@ -1,0 +1,32 @@
+{
+  "team_a": "Sırbistan",
+  "team_b": "Brezilya",
+  "score": "3-0",
+  "winner": "Sırbistan",
+  "year": "2022",
+  "tournament": "Dünya Şampiyonası",
+  "round_name": "Final",
+  "attack_pct_a": "%47",
+  "attack_pct_b": "%38",
+  "blocks_a": "12",
+  "blocks_b": "5",
+  "aces_a": "9",
+  "aces_b": "3",
+  "errors_a": "17",
+  "errors_b": "23",
+  "sets": [
+    {
+      "a": 25,
+      "b": 18
+    },
+    {
+      "a": 25,
+      "b": 22
+    },
+    {
+      "a": 25,
+      "b": 20
+    }
+  ],
+  "notes": "Sırbistan üst üste ikinci Dünya Şampiyonluğu. Bošković 36 sayı attı."
+}

@@ -1,0 +1,36 @@
+{
+  "team_a": "İtalya",
+  "team_b": "Japonya",
+  "score": "3-1",
+  "winner": "İtalya",
+  "year": "2024",
+  "tournament": "VNL",
+  "round_name": "Final",
+  "attack_pct_a": "%48",
+  "attack_pct_b": "%42",
+  "blocks_a": "12",
+  "blocks_b": "2",
+  "aces_a": "5",
+  "aces_b": "3",
+  "errors_a": "22",
+  "errors_b": "18",
+  "sets": [
+    {
+      "a": 25,
+      "b": 17
+    },
+    {
+      "a": 25,
+      "b": 17
+    },
+    {
+      "a": 21,
+      "b": 25
+    },
+    {
+      "a": 25,
+      "b": 20
+    }
+  ],
+  "notes": "İtalya, Japonya'yı mağlup ederek VNL şampiyonu oldu."
+}

@@ -1,0 +1,92 @@
+{
+  "team": "İtalya",
+  "year": "2024",
+  "tournament": "VNL / Olimpiyat",
+  "coach": "Julio Velasco",
+  "players": [
+    {
+      "number": "1",
+      "name": "Alessia Orro",
+      "position": "Kurucu (S)",
+      "height": "1.77m",
+      "club": "Vero Volley Milano"
+    },
+    {
+      "number": "3",
+      "name": "Elena Pietrini",
+      "position": "Dış Smaçör (OH)",
+      "height": "1.84m",
+      "club": "Savino del Bene Scandicci"
+    },
+    {
+      "number": "4",
+      "name": "Monica De Gennaro",
+      "position": "Libero (L)",
+      "height": "1.68m",
+      "club": "Igor Gorgonzola Novara"
+    },
+    {
+      "number": "5",
+      "name": "Caterina Bosetti",
+      "position": "Dış Smaçör (OH)",
+      "height": "1.82m",
+      "club": "Igor Gorgonzola Novara"
+    },
+    {
+      "number": "6",
+      "name": "Anna Danesi",
+      "position": "Orta Oyuncu (MB)",
+      "height": "1.93m",
+      "club": "Vero Volley Milano"
+    },
+    {
+      "number": "9",
+      "name": "Miriam Sylla",
+      "position": "Dış Smaçör (OH)",
+      "height": "1.82m",
+      "club": "Imoco Volley Conegliano"
+    },
+    {
+      "number": "11",
+      "name": "Paola Egonu",
+      "position": "Karşı Smaçör (OPP)",
+      "height": "1.93m",
+      "club": "Vero Volley Milano"
+    },
+    {
+      "number": "13",
+      "name": "Sarah Fahr",
+      "position": "Orta Oyuncu (MB)",
+      "height": "1.95m",
+      "club": "Imoco Volley Conegliano"
+    },
+    {
+      "number": "14",
+      "name": "Ekaterina Anthropova",
+      "position": "Dış Smaçör (OH)",
+      "height": "1.85m",
+      "club": "Savino del Bene Scandicci"
+    },
+    {
+      "number": "17",
+      "name": "Marina Lubian",
+      "position": "Orta Oyuncu (MB)",
+      "height": "1.93m",
+      "club": "Imoco Volley Conegliano"
+    },
+    {
+      "number": "18",
+      "name": "Myriam Sylla",
+      "position": "Dış Smaçör (OH)",
+      "height": "1.82m",
+      "club": "Imoco Volley Conegliano"
+    },
+    {
+      "number": "20",
+      "name": "Loveth Omoruyi",
+      "position": "Orta Oyuncu (MB)",
+      "height": "1.93m",
+      "club": "Il Bisonte Firenze"
+    }
+  ]
+}

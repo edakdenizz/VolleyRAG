@@ -1,0 +1,71 @@
+{
+  "team": "Sırbistan",
+  "year": "2023",
+  "tournament": "EuroVolley / VNL",
+  "coach": "Daniele Santarelli",
+  "players": [
+    {
+      "number": "2",
+      "name": "Maja Ognjenović",
+      "position": "Kurucu (S)",
+      "height": "1.82m",
+      "club": "Imoco Volley"
+    },
+    {
+      "number": "3",
+      "name": "Bianka Buša",
+      "position": "Orta Oyuncu (MB)",
+      "height": "1.92m",
+      "club": "Eczacıbaşı"
+    },
+    {
+      "number": "4",
+      "name": "Tijana Bošković",
+      "position": "Dış Smaçör (OH)",
+      "height": "1.93m",
+      "club": "VakıfBank"
+    },
+    {
+      "number": "7",
+      "name": "Jovana Stevanović",
+      "position": "Orta Oyuncu (MB)",
+      "height": "1.95m",
+      "club": "VakıfBank"
+    },
+    {
+      "number": "11",
+      "name": "Bojana Milenkovic",
+      "position": "Dış Smaçör (OH)",
+      "height": "1.88m",
+      "club": "Developres"
+    },
+    {
+      "number": "15",
+      "name": "Milena Rašić",
+      "position": "Orta Oyuncu (MB)",
+      "height": "1.92m",
+      "club": "Unendo Yamamay Busto"
+    },
+    {
+      "number": "16",
+      "name": "Silvija Popović",
+      "position": "Libero (L)",
+      "height": "1.71m",
+      "club": "Volley Bergamo"
+    },
+    {
+      "number": "18",
+      "name": "Mina Popović",
+      "position": "Kurucu (S)",
+      "height": "1.79m",
+      "club": "Savino del Bene Scandicci"
+    },
+    {
+      "number": "19",
+      "name": "Slađana Mirković",
+      "position": "Dış Smaçör (OH)",
+      "height": "1.84m",
+      "club": "Fenerbahçe"
+    }
+  ]
+}

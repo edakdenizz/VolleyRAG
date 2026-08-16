@@ -1,0 +1,64 @@
+{
+  "team": "Çin",
+  "year": "2023",
+  "tournament": "VNL",
+  "coach": "Cai Bin",
+  "players": [
+    {
+      "number": "2",
+      "name": "Li Yingying",
+      "position": "Dış Smaçör (OH)",
+      "height": "1.94m",
+      "club": "Tianjin Bohai Bank"
+    },
+    {
+      "number": "3",
+      "name": "Gong Xiangyu",
+      "position": "Kurucu (S)",
+      "height": "1.78m",
+      "club": "Jiangsu Zhongtian"
+    },
+    {
+      "number": "4",
+      "name": "Wang Yunzhu",
+      "position": "Dış Smaçör (OH)",
+      "height": "1.87m",
+      "club": "Beijing BAIC"
+    },
+    {
+      "number": "10",
+      "name": "Yuan Xinyue",
+      "position": "Orta Oyuncu (MB)",
+      "height": "2.00m",
+      "club": "Tianjin Bohai Bank"
+    },
+    {
+      "number": "12",
+      "name": "Zhang Changning",
+      "position": "Dış Smaçör (OH)",
+      "height": "1.90m",
+      "club": "Jiangsu Zhongtian"
+    },
+    {
+      "number": "15",
+      "name": "Wang Mengjie",
+      "position": "Karşı Smaçör (OPP)",
+      "height": "1.89m",
+      "club": "Tianjin Bohai Bank"
+    },
+    {
+      "number": "18",
+      "name": "Liu Xiaotong",
+      "position": "Dış Smaçör (OH)",
+      "height": "1.90m",
+      "club": "Shanghai Bright Ubest"
+    },
+    {
+      "number": "20",
+      "name": "Ding Xia",
+      "position": "Kurucu (S)",
+      "height": "1.73m",
+      "club": "Shanghai Bright Ubest"
+    }
+  ]
+}

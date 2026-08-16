@@ -1,0 +1,36 @@
+{
+  "team_a": "İtalya",
+  "team_b": "Türkiye",
+  "score": "3-1",
+  "winner": "İtalya",
+  "year": "2024",
+  "tournament": "VNL",
+  "round_name": "Final",
+  "attack_pct_a": "%45",
+  "attack_pct_b": "%40",
+  "blocks_a": "8",
+  "blocks_b": "6",
+  "aces_a": "5",
+  "aces_b": "4",
+  "errors_a": "19",
+  "errors_b": "23",
+  "sets": [
+    {
+      "a": 25,
+      "b": 22
+    },
+    {
+      "a": 22,
+      "b": 25
+    },
+    {
+      "a": 25,
+      "b": 20
+    },
+    {
+      "a": 25,
+      "b": 23
+    }
+  ],
+  "notes": "Egonu maçta 35 sayı attı."
+}
